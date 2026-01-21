@@ -1,0 +1,91 @@
+* {
+  margin-top: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.site-header {
+  border-bottom: rgb(192, 133, 218) 4px;
+  background: linear-gradient(to right, #000, rgb(97, 47, 47), #642a2a);
+  padding: 1.5rem 1rem;
+  text-align: center;
+  color: white;
+}
+.header-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  gap: 30rem;
+  height: 90px;
+}
+.header-container h1 {
+  font-size: 20px;
+  text-shadow: aquamarine 0 0 15px;
+  margin: 0;
+  justify-self: center;
+}
+.header-container img:first-child {
+  width: 95px;
+  height: 90px;
+  justify-self: start;
+}
+.header-container img :last-child {
+  width: 80px;
+  height: 75px;
+  justify-self: end;
+}
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+.section p {
+  font-size: 25px;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+  text-align: left;
+}
+.section ul {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 18px;
+  text-align: left;
+}
+.section ol {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 18px;
+  text-align: left;
+}
+.section mark {
+  font-size: 25px;
+  margin: 0 auto;
+  line-height: 1.6;
+  text-align: left;
+}
+.video {
+  display: flex;
+  justify-content: center;
+  padding: 60px 40px;
+  border: rgb(247, 11, 90) 10px;
+  box-shadow: rgb(80, 40, 189) 0 0 30px;
+}
+.video :hover {
+  box-shadow:
+    rgb(0, 0, 0) 0 0 50px,
+    rgb(17, 4, 92) 0 0 100px;
+  transform: scale(1.05);
+}
+.footer {
+  display: flex;
+  justify-content: center;
+  padding: 20px 30px;
+  font-size: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: linear-gradient(to right, #491e1e, #851d37, #860e0e);
+}
