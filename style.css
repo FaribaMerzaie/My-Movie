@@ -10,13 +10,15 @@
   text-align: center;
   color: white;
 }
-.header-container {
+.site-header .header-container {
   display: flex;
   justify-content: center;
   flex-direction: row;
   align-items: center;
-  gap: 30rem;
-  height: 90px;
+  gap: 500px;
+  height: auto;
+  width: 100%;
+  padding: 20px 0;
 }
 .header-container h1 {
   font-size: 20px;
@@ -24,15 +26,19 @@
   margin: 0;
   justify-self: center;
 }
-.header-container img:first-child {
+.header-container img {
+  display: flex;
+  justify-content: center;
   width: 95px;
   height: 90px;
-  justify-self: start;
+  gap: 40px;
 }
-.header-container img :last-child {
+.header-container img {
+  display: flex;
   width: 80px;
   height: 75px;
-  justify-self: end;
+  justify-content: center;
+  gap: 40px;
 }
 .section {
   padding: 60px 20px;
@@ -69,10 +75,15 @@
   display: flex;
   justify-content: center;
   padding: 60px 40px;
+  overflow: hidden;
   border: rgb(247, 11, 90) 10px;
   box-shadow: rgb(80, 40, 189) 0 0 30px;
+  width: 100%;
+  height: auto;
+  max-width: 900px;
+  border-radius: 30px;
 }
-.video :hover {
+.video:hover {
   box-shadow:
     rgb(0, 0, 0) 0 0 50px,
     rgb(17, 4, 92) 0 0 100px;
